@@ -1,0 +1,1 @@
+Please add your node here and feel free to open a channel
