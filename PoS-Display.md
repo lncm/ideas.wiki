@@ -7,6 +7,8 @@ Here is some of the text we might want to show on the [HD44780](https://en.wikip
 * (Unknown error) `“I’m sorry, an unrecoverable error occurred. Please reset me”`
 * (All good) `“Everything is working! [show dashboard stats here]”`
 
+Take a look at [Material guidelines](https://material.io/design/communication/writing.html#principles) to improve the text
+
 ***
 
 On the [e-ink display](https://www.waveshare.com/wiki/2.7inch_e-Paper_HAT_(B)) we want to display:
