@@ -5,12 +5,12 @@ Please add your node here and feel free to connect or open a channel to any.
 | Alias        | Implementation | Chain    | Connection string
 | -------------|----------------|----------|:------------------
 | lncm-ad-1    | lnd            | mainnet  | `03f443605e76840a654b19247240d98ac56d1b80ec069dc608bf98e3bb172b68ee@cnxth.mooo.com:9735`
-| PinkiePie    | c-lightning    | mainnet  | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@203.150.162.194:9735`
+| PinkiePie    | c-lightning    | mainnet  | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@meedamian.ddns.net:9735`
 | PinkiePie    | c-lightning    | mainnet  | Tor&nbsp;v3:&nbsp;`032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@o3s5j4j37nbyzgvbngn3ahpmttvviyensw34klhqzw7in7vfzz646lqd.onion:9735`
 | lncm-all-1   | c-lightning    | testnet3 | Tor&nbsp;v3:&nbsp;`02e888295220a5254a5f0486538dc77c0357ee9727db2e9173e6a76646d4aa332e@hxz6xeqvmi5s6rbqqtgu4qkihgdkwbnc7h2vnsn3qkahhffau6afbsyd.onion:9733`
 | lncm-all-2   | lnd            | testnet3 | `024c408c3e64ce9fccf964ad28cd2bb9a0987d3555c65747cade0690c6bb74e5e1@meedamian.ddns.net:9734`
 | PrincessLuna | c-lightning    | testnet3 | Tor&nbsp;v2:&nbsp;`03f156811eee5078add53d46ef9b00cf1ab9a1c43fc74d3db64312cb65815f3a99@3fogovde3pptrkub.onion:9735`
-| add          | your           | node     | here |
+| add          | your           | node     | here
 
 
 ### Bitcoin
