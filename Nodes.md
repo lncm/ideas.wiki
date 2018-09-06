@@ -2,6 +2,8 @@ Please add your node here and feel free to connect or open a channel to any.
 
 ### Lightning
 
+> **Note**: Click on a QR code to make it bigger
+
 | QR            | Alias        | Implementation | Chain    | Connection string
 |---------------|--------------|----------------|----------|:------------------
 | -             | lncm-ad-1    | lnd            | mainnet  | `03f443605e76840a654b19247240d98ac56d1b80ec069dc608bf98e3bb172b68ee@cnxth.mooo.com:9735`
