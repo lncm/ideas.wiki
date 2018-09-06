@@ -3,7 +3,7 @@ Please add your node here and feel free to connect or open a channel to any.
 ### Lightning
 
 | Alias        | Implementation | Chain    | Connection string
-| -------------|----------------|----------|:---------------------------
+| -------------|----------------|----------|:------------------
 | lncm-ad-1    | lnd            | mainnet  | `03f443605e76840a654b19247240d98ac56d1b80ec069dc608bf98e3bb172b68ee@cnxth.mooo.com:9735`
 | PinkiePie    | c-lightning    | mainnet  | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@203.150.162.194:9735`
 | PinkiePie    | c-lightning    | mainnet  | Tor&nbsp;v3:&nbsp;`032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@o3s5j4j37nbyzgvbngn3ahpmttvviyensw34klhqzw7in7vfzz646lqd.onion:9735`
@@ -15,8 +15,8 @@ Please add your node here and feel free to connect or open a channel to any.
 
 ### Bitcoin
 
-| Implementation  | Network  | Address   
-|-----------------|----------|:--------------------
+| Implementation  | Chain    | Address   
+|-----------------|----------|:--------
 | bitcoind        | mainnet  | `cnxth.mooo.com:8333`
 | bitcoind        | mainnet  | `meedamian.ddns.net:8333`
 | bitcoind        | mainnet  | Tor&nbsp;v2:&nbsp;`tfvfqbkl4e53uzk2.onion:8333`
