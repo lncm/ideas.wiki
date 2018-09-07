@@ -4,17 +4,17 @@ Please add your node here and feel free to connect or open a channel to any.
 
 > **Note**: Click on a QR code to make it bigger
 
-| QR            | Alias        | Client        | Chain    | Network     |Connection string
-|---------------|--------------|---------------|----------|-------------|:------------------
-| -             | lncm-ad-1    | [lnd]         | mainnet  | IP v4       | `03f443605e76840a654b19247240d98ac56d1b80ec069dc608bf98e3bb172b68ee@cnxth.mooo.com:9735`
-| [![qr1]][qr1] | lncm-dm-1    | [c-lightning] | mainnet  | IP v4       | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@meedamian.ddns.net:9735`
-| [![qr2]][qr2] | lncm-dm-1    | [c-lightning] | mainnet  | Tor&nbsp;v3 | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@o3s5j4j37nbyzgvbngn3ahpmttvviyensw34klhqzw7in7vfzz646lqd.onion:9735`
-| [![qr3]][qr3] | lncm-dm-4    | [c-lightning] | testnet3 | Tor&nbsp;v3 | `02e888295220a5254a5f0486538dc77c0357ee9727db2e9173e6a76646d4aa332e@hxz6xeqvmi5s6rbqqtgu4qkihgdkwbnc7h2vnsn3qkahhffau6afbsyd.onion:9733`
-| [![qr4]][qr4] | lncm-dm-5    | [lnd]         | testnet3 | IP v4       | `024c408c3e64ce9fccf964ad28cd2bb9a0987d3555c65747cade0690c6bb74e5e1@meedamian.ddns.net:9734`
-| [![qr5]][qr5] | lncm-dm-3    | [c-lightning] | testnet3 | Tor&nbsp;v2 | `03f156811eee5078add53d46ef9b00cf1ab9a1c43fc74d3db64312cb65815f3a99@3fogovde3pptrkub.onion:9735`
+| QR            | Alias                 | Client              | Chain    | Network     |Connection string
+|---------------|-----------------------|---------------------|----------|-------------|:------------------
+| -             | lncm&#8209;ad&#8209;1 | [lnd]               | mainnet  | IP v4       | `03f443605e76840a654b19247240d98ac56d1b80ec069dc608bf98e3bb172b68ee@cnxth.mooo.com:9735`
+| [![qr1]][qr1] | lncm&#8209;dm&#8209;1 | [c&#8209;lightning] | mainnet  | IP v4       | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@meedamian.ddns.net:9735`
+| [![qr2]][qr2] | lncm&#8209;dm&#8209;1 | [c&#8209;lightning] | mainnet  | Tor&nbsp;v3 | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@o3s5j4j37nbyzgvbngn3ahpmttvviyensw34klhqzw7in7vfzz646lqd.onion:9735`
+| [![qr3]][qr3] | lncm&#8209;dm&#8209;4 | [c&#8209;lightning] | testnet3 | Tor&nbsp;v3 | `02e888295220a5254a5f0486538dc77c0357ee9727db2e9173e6a76646d4aa332e@hxz6xeqvmi5s6rbqqtgu4qkihgdkwbnc7h2vnsn3qkahhffau6afbsyd.onion:9733`
+| [![qr4]][qr4] | lncm&#8209;dm&#8209;5 | [lnd]               | testnet3 | IP v4       | `024c408c3e64ce9fccf964ad28cd2bb9a0987d3555c65747cade0690c6bb74e5e1@meedamian.ddns.net:9734`
+| [![qr5]][qr5] | lncm&#8209;dm&#8209;3 | [c&#8209;lightning] | testnet3 | Tor&nbsp;v2 | `03f156811eee5078add53d46ef9b00cf1ab9a1c43fc74d3db64312cb65815f3a99@3fogovde3pptrkub.onion:9735`
 
 [lnd]: https://github.com/lightningnetwork/lnd
-[c-lightning]: https://github.com/ElementsProject/lightning
+[c&#8209;lightning]: https://github.com/ElementsProject/lightning
 [qr1]: https://raw.githubusercontent.com/wiki/lncm/ideas/mainnet-ipv4.png
 [qr2]: https://raw.githubusercontent.com/wiki/lncm/ideas/mainnet-torv3.png
 [qr3]: https://raw.githubusercontent.com/wiki/lncm/ideas/testnet-torv3.png
