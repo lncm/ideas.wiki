@@ -29,6 +29,7 @@ Please add your node here and feel free to connect or open a channel to any.
 | [bitcoind] | mainnet  | IP v4       | `cnxth.mooo.com:8333`
 | [bitcoind] | mainnet  | IP v4       | `meedamian.ddns.net:8333`
 | [bitcoind] | mainnet  | Tor&nbsp;v2 | `tfvfqbkl4e53uzk2.onion:8333`
+| [bitcoind] | mainnet  | Tor&nbsp;v2 | `7byh3hrfjg6ayimv.onion:8333`
 | [bitcoind] | mainnet  | Tor&nbsp;v2 | `xv7pt6etwxiygss6.onion:8444`
 | [bitcoind] | testnet3 | IP v4       | `meedamian.ddns.net:18333`
 | [bitcoind] | testnet3 | Tor&nbsp;v2 | `s7eo5ftart6m3tmm.onion:18333`
