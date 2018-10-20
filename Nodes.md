@@ -22,7 +22,7 @@ Please add your node here and feel free to connect or open a channel to any.
 [qr3]: https://raw.githubusercontent.com/wiki/lncm/ideas/testnet-torv3.png
 [qr4]: https://raw.githubusercontent.com/wiki/lncm/ideas/testnet-ipv4.png
 [qr5]: https://raw.githubusercontent.com/wiki/lncm/ideas/testnet-torv2.png
-[qr6]: https://user-images.githubusercontent.com/83470/47255949-4d366100-d4a2-11e8-9aa6-ffe9aa5ff00d.png
+[qr6]: https://user-images.githubusercontent.com/83470/47255967-9981a100-d4a2-11e8-9e82-ad1229f2160e.png
 
 ### Bitcoin
 
