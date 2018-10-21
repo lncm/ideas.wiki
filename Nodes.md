@@ -33,6 +33,8 @@ Please add your node here and feel free to connect or open a channel to any.
 | [bitcoind] | mainnet  | IP v4       | `meedamian.ddns.net:8333`
 | [bitcoind] | mainnet  | Tor&nbsp;v2 | `tfvfqbkl4e53uzk2.onion:8333`
 | [bitcoind] | mainnet  | Tor&nbsp;v2 | `xv7pt6etwxiygss6.onion:8444`
+| [bitcoind] | mainnet  | Tor&nbsp;v2 | `5aoh3khoni72dx3n.onion:8333`
+| [bitcoind] | mainnet (prune=1500) | Tor&nbsp;v2 | `gz2rvbiajvkmzg5c.onion:8333`
 | [bitcoind] | testnet3 | IP v4       | `meedamian.ddns.net:18333`
 | [bitcoind] | testnet3 | Tor&nbsp;v2 | `s7eo5ftart6m3tmm.onion:18333`
 | [bitcoind] | testnet3 | Tor&nbsp;v2 | `jcjd5kdwhae54bvi.onion:18444`
