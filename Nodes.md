@@ -44,3 +44,5 @@ Please add your node here and feel free to connect or open a channel to any.
 | [bitcoind] | testnet3 | Tor&nbsp;v2 | `jcjd5kdwhae54bvi.onion:18444`
 
 [bitcoind]: https://github.com/bitcoin/bitcoin
+
+**Note:** you can use this online QR code [generator](https://www.the-qrcode-generator.com) to add images.
