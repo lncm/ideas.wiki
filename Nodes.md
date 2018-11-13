@@ -11,7 +11,7 @@ Please add your node here and feel free to connect or open a channel to any.
 | [![qr2]][qr2] | lncm&#8209;dm&#8209;1 | [c&#8209;lightning] | mainnet  | Tor&nbsp;v3 | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@o3s5j4j37nbyzgvbngn3ahpmttvviyensw34klhqzw7in7vfzz646lqd.onion:9735`
 | [![qr7]][qr7] | lncm-nolim1t #reckless | [c&#8209;lightning] | mainnet | Tor&nbsp;v3 | `0342577eb91865c1ae799ef4e0ed4f6c3bd279ecf69dce41cb14f4a597054674a4@uhnqjzxjgmot5zqj5kdg5pmo2p662v6jghv5assn6kydua3gpotw6gid.onion:9735`
 | [![qr6]][qr6] | lncm-nolim1t #reckless | [c&#8209;lightning] | mainnet | IPv4 | `0342577eb91865c1ae799ef4e0ed4f6c3bd279ecf69dce41cb14f4a597054674a4@reckless.nolim1t.co:9735`
-| [![qr6]][qr6] | lncm-nolim1t #reckless | [c&#8209;lightning] | mainnet | IPv4 | `0342577eb91865c1ae799ef4e0ed4f6c3bd279ecf69dce41cb14f4a597054674a4@nl-main.lncm.io:9735`
+| | lncm-nolim1t #reckless | [c&#8209;lightning] | mainnet | IPv4 | `0342577eb91865c1ae799ef4e0ed4f6c3bd279ecf69dce41cb14f4a597054674a4@nl-main.lncm.io:9735`
 | | LNCM-NL-2 #makebitcoingreatagain | [lnd] | mainnet | IPv4 | `0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728@reckless.nolim1t.co:9739`
 | | LNCM-NL-2 #makebitcoingreatagain | [lnd] | mainnet | Tor&nbsp;v3 | `0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728@es3vqw62flcpawyoa3bc32xvcrljop227pgcibyvck263ipnx3ym6gid.onion:9739`
 | | LNCM-NL-2 #makebitcoingreatagain | [lnd] | mainnet | IPV4 | `0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728@nl-main.lncm.io:9739`
