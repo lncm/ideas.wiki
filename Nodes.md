@@ -14,7 +14,6 @@ Please add your node here and feel free to connect or open a channel to any.
 | | lncm-nolim1t-1 (prune=1500) | [lnd] | mainnet | IPV4 | `0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728@nl-main.lncm.io:9739`
 | [![qr7]][qr7] | lncm-nolim1t-2-pi-1 PI Node | [lnd] | mainnet | Tor&nbsp;v2 | `032658fa3a01177b381618af9a5b92f95d90b801752ef1a43f88b81b192f891bdb@hpgafshrrwx2pes2.onion:9735`
 | [![qr6]][qr6] | lncm-nolim1t-2-pi-1 PI Node | [lnd] | mainnet | IPv4 | `032658fa3a01177b381618af9a5b92f95d90b801752ef1a43f88b81b192f891bdb@reckless.nolim1t.co:9741`
-| [![qr8]][qr8] | LNCM-NL3 🚀🌑 Apple PI | [c&#8209;lightning] | mainnet | Tor&nbsp;v2 | `0236494ec0e2601612c399b7d00472e5216b8c5dd6a12242cfb082104ac6753dd2@tocmfc43vwkm7koa.onion:9735`
 | [![qr3]][qr3] | lncm&#8209;dm&#8209;4 | [c&#8209;lightning] | testnet3 | Tor&nbsp;v3 | `02e888295220a5254a5f0486538dc77c0357ee9727db2e9173e6a76646d4aa332e@hxz6xeqvmi5s6rbqqtgu4qkihgdkwbnc7h2vnsn3qkahhffau6afbsyd.onion:9733`
 | [![qr4]][qr4] | lncm&#8209;dm&#8209;5 | [lnd]               | testnet3 | IP v4       | `024c408c3e64ce9fccf964ad28cd2bb9a0987d3555c65747cade0690c6bb74e5e1@meedamian.ddns.net:9734`
 | [![qr5]][qr5] | lncm&#8209;dm&#8209;3 | [c&#8209;lightning] | testnet3 | Tor&nbsp;v2 | `03f156811eee5078add53d46ef9b00cf1ab9a1c43fc74d3db64312cb65815f3a99@3fogovde3pptrkub.onion:9735`
@@ -28,7 +27,6 @@ Please add your node here and feel free to connect or open a channel to any.
 [qr5]: https://raw.githubusercontent.com/wiki/lncm/ideas/testnet-torv2.png
 [qr6]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/pi-boss-node.png
 [qr7]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/pi-boss-node-tor.png
-[qr8]: https://user-images.githubusercontent.com/83470/47630126-af155b80-db71-11e8-9770-2e9918ac2204.png
 [qr9]: https://github.com/AnotherDroog/pi/blob/master/cnxth.mooo.com.png
 ### Bitcoin
 
