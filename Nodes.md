@@ -8,9 +8,9 @@ Buy real products with lightning with our box.
 
 | QR            | Location                | Alias             |Connection string
 |---------------|-----------------------|---------------------|----------
-| QR | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food4Thought | TorV3: ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@madd2ux2cejz7avjmms7czyf7ztucbj2pmmm4whnwwmqljbftncxlmqd.onion:9735``` |
-| QR | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food4Thought | TorV2: ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@dikl5x6xp5hjg35o.onion:9735``` |
-| QR | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food4Thought | Clearnet: ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@food4thought.lncm.io:9750``` |
+| ![qr-f4t-torv3]][qr-f4t-torv3] | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food4Thought | TorV3: ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@madd2ux2cejz7avjmms7czyf7ztucbj2pmmm4whnwwmqljbftncxlmqd.onion:9735``` |
+| ![qr-f4t-torv2]][qr-f4t-torv2] | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food4Thought | TorV2: ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@dikl5x6xp5hjg35o.onion:9735``` |
+| ![qr-f4t-clearnet]][qr-f4t-clearnet] | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food4Thought | Clearnet: ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@food4thought.lncm.io:9750``` |
 
 
 #### Our nodes
@@ -44,6 +44,9 @@ Buy real products with lightning with our box.
 [qr10]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/lncm-nolim1t-1.png
 [qr11]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/lncm-nolim1t-1-tor.png
 [qr12]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/lncm-nolim1t-1-althost.png
+[qr-f4t-clearnet]: https://raw.githubusercontent.com/lncm/ideas/master/food4thought_clearnet.png
+[qr-f4t-tor2]: https://raw.githubusercontent.com/lncm/ideas/master/food4thought_torv2.png
+[qr-f4t-tor3]: https://raw.githubusercontent.com/lncm/ideas/master/food4thought_torv3.png
 
 ### Bitcoin
 
