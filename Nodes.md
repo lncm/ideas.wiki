@@ -43,9 +43,9 @@ Buy real products with lightning with our box.
 [qr10]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/lncm-nolim1t-1.png
 [qr11]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/lncm-nolim1t-1-tor.png
 [qr12]: https://raw.githubusercontent.com/nolim1t/nolim1t.github.io/master/lnnodes/lncm-nolim1t-1-althost.png
-[qr-f4t-clearnet]: https://raw.githubusercontent.com/lncm/ideas/master/food4thought_clearnet.png
-[qr-f4t-tor2]: https://raw.githubusercontent.com/lncm/ideas/master/food4thought_torv2.png
-[qr-f4t-tor3]: https://raw.githubusercontent.com/lncm/ideas/master/food4thought_torv3.png
+[qr-f4t-clearnet]: https://raw.githubusercontent.com/wiki/lncm/ideas/f4t-ipv4.png
+[qr-f4t-tor2]: https://raw.githubusercontent.com/wiki/lncm/ideas/f4t-torv2.png
+[qr-f4t-tor3]: https://raw.githubusercontent.com/wiki/lncm/ideas/f4t-torv3.png
 
 ### Bitcoin
 
