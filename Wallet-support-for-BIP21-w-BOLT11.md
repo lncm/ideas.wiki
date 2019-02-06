@@ -13,7 +13,7 @@ Name                       | tested version | BTC  | LN   | Notes
 [Zap]                      |                |  ❌  |  ✅  |
 [Bitcoin Lightning Wallet] |                |  ❌  |  ✅  |
 [BlueWallet]               |                |  ✅  |  ❌  | Has separate wallets for BTC and LN
-[Peach]                    |                |  ✅  |  ✅  | Custodial
+[LightningPeach]           |                |  ✅  |  ✅  | Custodial
 [Swiftning]                |                |  ✅  |  ✅  | Testnet-only
 [Wallet of Satoshi]        |                |  ✅  |  ✅  | Custodial
 
@@ -26,6 +26,7 @@ Name                       | tested version | BTC  | LN   | Notes
 [Zap]: https://zap.jackmallers.com/
 [Bitcoin Lightning Wallet]: https://lightning-wallet.com/
 [BlueWallet]: https://bluewallet.io/
+[LightningPeach]: https://lightningpeach.com/
 
 ## Test data
 
