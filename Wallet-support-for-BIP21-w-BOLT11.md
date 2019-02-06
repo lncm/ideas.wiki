@@ -13,7 +13,9 @@ Name                       | tested version | BTC  | LN   | Notes
 [Zap]                      |                |  ❌  |  ✅  |
 [Bitcoin Lightning Wallet] |                |  ❌  |  ✅  |
 [BlueWallet]               |                |  ✅  |  ❌  | Has separate wallets for BTC and LN
-
+[Peach]                    |                |  ✅  |  ✅  | Custodial
+[Swiftning]                |                |  ✅  |  ✅  | Testnet-only
+[Wallet of Satoshi]        |                |  ✅  |  ✅  | Custodial
 
 [Samourai]: https://samouraiwallet.com/
 [BRD]: https://brd.com/
