@@ -28,6 +28,7 @@ Name                       | tested version | BTC  | LN   | Notes
 [BlueWallet]: https://bluewallet.io/
 [LightningPeach]: https://lightningpeach.com/
 [Swiftning]: https://swiftlightning.io/
+[Wallet of Satoshi]: https://walletofsatoshi.com
 
 ## Test data
 
