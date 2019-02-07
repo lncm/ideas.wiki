@@ -44,4 +44,4 @@ bitcoin:1DamianM2k8WfNEeJmyqSe2YW1upB7UATx?amount=0.000001&lightning=lnbc1u1pwry
 
 [![qr]][qr]
 
-[qr]: https://raw.githubusercontent.com/wiki/lncm/ideas/wallet-test-qr.png
+[qr]: https://raw.githubusercontent.com/wiki/lncm/ideas/wallet-test-qr.png?1
