@@ -11,7 +11,7 @@ Buy real products with lightning with our box.
 | [![qr-f4t-clearnet]][qr-f4t-clearnet] | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food and Drink | Clearnet | ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@food4thought.lncm.io:9735``` |
 | [![qr-f4t-tor3]][qr-f4t-tor3] | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food and Drink | TorV3 | ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@madd2ux2cejz7avjmms7czyf7ztucbj2pmmm4whnwwmqljbftncxlmqd.onion:9735``` |
 | [![qr-f4t-tor2]][qr-f4t-tor2] | Chiang Mai: [Food4Thought](https://goo.gl/maps/6KFbghF6TVQ2) | Food and Drink | TorV2 | ```02f5317605dae7b05351696f20f191e1c4c2a12d3228ef460b65b6b7dc9ad28bb6@dikl5x6xp5hjg35o.onion:9735``` |
-| [![qr-cube-clearnet]][qr-cube-clearnet] | Chiang Mai: [Cube7](https://goo.gl/maps/) | Food and Drink | Clearnet | ```038b872665511d51267dd5f0cdcd5555b2d3ff0dc92d737c2d1a0cdc0790a01e84@cube7.ddns.net:9735``` |
+| [![qr-cube-clearnet]][qr-cube-clearnet] | Chiang Mai: [Cube7](/https://goo.gl/maps/qu1L3eQwawE2) | Food and Drink | Clearnet | ```038b872665511d51267dd5f0cdcd5555b2d3ff0dc92d737c2d1a0cdc0790a01e84@cube7.ddns.net:9735``` |
 
 #### Our nodes
 
