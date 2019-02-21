@@ -46,7 +46,7 @@ Buy real products with lightning with our box.
 [qr-f4t-clearnet]: https://raw.githubusercontent.com/wiki/lncm/ideas/f4t-ipv4.png
 [qr-f4t-tor2]: https://raw.githubusercontent.com/wiki/lncm/ideas/f4t-torv2.png
 [qr-f4t-tor3]: https://raw.githubusercontent.com/wiki/lncm/ideas/f4t-torv3.png
-
+[qr-cube-clearnet]: https://github.com/lncm/ideas/raw/master/cube7.png
 ### Bitcoin
 
 | Client     | Chain    | Network     | Address   
