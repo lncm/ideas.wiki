@@ -22,11 +22,7 @@ Buy real products with lightning with our box.
 | ![qr9][qr9]             | lncm&#8209;ad&#8209;1 | [lnd]               | mainnet  | IP v4       | `03f443605e76840a654b19247240d98ac56d1b80ec069dc608bf98e3bb172b68ee@cnxth.mooo.com:9735`
 | [![qr1]][qr1] | lncm&#8209;dm&#8209;2 | [lnd] | mainnet  | IP v4       | `03935a378993d0b55056801b11957aaecb9f85f34b64245f864c22a2d25001de74@meedamian.ddns.net:9739`
 | [![qr2]][qr2] | lncm&#8209;dm&#8209;1 | [c&#8209;lightning] | mainnet  | Tor&nbsp;v3 | `032260c3b64b471b7eb0630b4af5d07ca94ff4e759573cbbe1bfb25845c375ed6e@o3s5j4j37nbyzgvbngn3ahpmttvviyensw34klhqzw7in7vfzz646lqd.onion:9735`
-| [![qr10]][qr10] | [lncm-nl-2 (Alpine Node!)](https://1ml.com/node/0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728) | [lnd] | mainnet | IPv4 | `0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728@reckless.nolim1t.co:9739`
-| [![qr11]][qr11] | [lncm-nl-2 (Alpine Node!)](https://1ml.com/node/0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728) | [lnd] | mainnet | Tor&nbsp;v3 | `0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728@es3vqw62flcpawyoa3bc32xvcrljop227pgcibyvck263ipnx3ym6gid.onion:9739`
-| [![qr12]][qr12] | [lncm-nl-2 (Alpine Node!)](https://1ml.com/node/0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728) | [lnd] | mainnet | IPV4 | `0207e84c3f26846744509c76cdd8215119d88e4e07b8f885f3657025fcb49bb728@nl-main.lncm.io:9739`
 | [![qr7]][qr7] | llncm-nl-1 (PI Archival)| [lnd] | mainnet | Tor&nbsp;v2 | `032658fa3a01177b381618af9a5b92f95d90b801752ef1a43f88b81b192f891bdb@hpgafshrrwx2pes2.onion:9735`
-| [![qr6]][qr6] | lncm-nl-1 (PI Archival) | [lnd] | mainnet | IPv4 | `032658fa3a01177b381618af9a5b92f95d90b801752ef1a43f88b81b192f891bdb@reckless.nolim1t.co:9741`
 | [![qr3]][qr3] | lncm&#8209;dm&#8209;4 | [c&#8209;lightning] | testnet3 | Tor&nbsp;v3 | `02e888295220a5254a5f0486538dc77c0357ee9727db2e9173e6a76646d4aa332e@hxz6xeqvmi5s6rbqqtgu4qkihgdkwbnc7h2vnsn3qkahhffau6afbsyd.onion:9733`
 | [![qr4]][qr4] | lncm&#8209;dm&#8209;5 | [lnd]               | testnet3 | IP v4       | `024c408c3e64ce9fccf964ad28cd2bb9a0987d3555c65747cade0690c6bb74e5e1@meedamian.ddns.net:9734`
 
