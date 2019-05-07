@@ -27,7 +27,7 @@ Buy real products with lightning with our box.
 | | [lncm3.nolim1t.co](https://1ml.com/node/030a97ec5d3b3be3cc825838f49c73ca543eec0c8e4d528ac6371b3ba131ea2d4a) - [The Box](https://github.com/lncm/pi-factory/commit/6a8f7f071c0fc5dcbc24161a5f9e1077d7593a46) | [lnd] | mainnet | Tor&nbsp;v2 | ```030a97ec5d3b3be3cc825838f49c73ca543eec0c8e4d528ac6371b3ba131ea2d4a@mhpbuyl5zkfapkzb.onion:9735```
 | | [lncm3.nolim1t.co](https://1ml.com/node/030a97ec5d3b3be3cc825838f49c73ca543eec0c8e4d528ac6371b3ba131ea2d4a) - [The Box](https://github.com/lncm/pi-factory/commit/6a8f7f071c0fc5dcbc24161a5f9e1077d7593a46) | [lnd] | mainnet | Tor&nbsp;v3 | ```030a97ec5d3b3be3cc825838f49c73ca543eec0c8e4d528ac6371b3ba131ea2d4a@w26c4bk3gtsxk3ebfuqeuxj3hehx3b57caddkhsiuefw6l56tesdobqd.onion:9735```
 | | [lncm-nl-1 Archival The BOX](https://1ml.com/node/032658fa3a01177b381618af9a5b92f95d90b801752ef1a43f88b81b192f891bdb) | [lnd] | mainnet | Tor&nbsp;v2 | `032658fa3a01177b381618af9a5b92f95d90b801752ef1a43f88b81b192f891bdb@wylokoxmxwga56ia.onion:9735`
-| [![qr3]][qr3] | lncm&#8209;dm&#8209;4 | [c&#8209;lightning] | testnet3 | Tor&nbsp;v3 | `02e888295220a5254a5f0486538dc77c0357ee9727db2e9173e6a76646d4aa332e@lncmnlqtc5rovakrv2q5unv2zy434hhvv4mjz65kveyy26wp5tl7hrqd.onion:9735`
+| [![qr3]][qr3] | lncm&#8209;dm&#8209;4 | [c&#8209;lightning] | testnet3 | Tor&nbsp;v3 | `02e888295220a5254a5f0486538dc77c0357ee9727db2e9173e6a76646d4aa332e@hxz6xeqvmi5s6rbqqtgu4qkihgdkwbnc7h2vnsn3qkahhffau6afbsyd.onion:9733`
 | [![qr4]][qr4] | lncm&#8209;dm&#8209;5 | [lnd]               | testnet3 | IP v4       | `024c408c3e64ce9fccf964ad28cd2bb9a0987d3555c65747cade0690c6bb74e5e1@meedamian.ddns.net:9734`
 
 [lnd]: https://github.com/lightningnetwork/lnd
