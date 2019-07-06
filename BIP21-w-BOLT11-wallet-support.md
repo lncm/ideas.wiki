@@ -4,31 +4,31 @@ This page lists compatibility with BIP21 w/BOLT11 across various BTC & LN wallet
 
 Name                       | tested version | BTC  | LN   | Notes
 --------------------------:|----------------|:----:|:----:|:-----------------------
-[Samourai]                 |                |  ✅  |  -   | Bitcoin-only wallet
-[BRD]                      |                |  ✅  |  -   | Bitcoin-only wallet
-[Edge]                     |                |  ✅  |  -   | Bitcoin-only wallet
-[Mycelium]                 |                |  ✅  |  -   | Bitcoin-only wallet
-[jaxx]                     |                |  ✅  |  -   | Bitcoin-only wallet
-[Eclair Mobile]            |                |  ✅  |  ✅  | Allows users to choose!
-[Zap]                      |                |  ❌  |  ✅  |
 [Bitcoin Lightning Wallet] |                |  ❌  |  ✅  |
 [BlueWallet]               |                |  ✅  |  ❌  | Has separate wallets for BTC and LN
+[BRD]                      |                |  ✅  |  -   | Bitcoin-only wallet
+[Eclair Mobile]            |                |  ✅  |  ✅  | Allows users to choose!
+[Edge]                     |                |  ✅  |  -   | Bitcoin-only wallet
+[jaxx]                     |                |  ✅  |  -   | Bitcoin-only wallet
 [LightningPeach]           |                |  ✅  |  ✅  | Custodial
+[Mycelium]                 |                |  ✅  |  -   | Bitcoin-only wallet
+[Samourai]                 |                |  ✅  |  -   | Bitcoin-only wallet
 [Swiftning]                |                |  ✅  |  ✅  | Testnet-only
 [Wallet of Satoshi]        |                |  ✅  |  ✅  | Custodial
+[Zap]                      |                |  ❌  |  ✅  |
 
-[Samourai]: https://samouraiwallet.com/
-[BRD]: https://brd.com/
-[Edge]: https://edge.app/
-[Mycelium]: https://mycelium.com/
-[jaxx]: https://jaxx.io/
-[Eclair Mobile]: https://play.google.com/store/apps/details?id=fr.acinq.eclair.wallet.mainnet2&hl=en
-[Zap]: https://zap.jackmallers.com/
 [Bitcoin Lightning Wallet]: https://lightning-wallet.com/
 [BlueWallet]: https://bluewallet.io/
+[BRD]: https://brd.com/
+[Eclair Mobile]: https://play.google.com/store/apps/details?id=fr.acinq.eclair.wallet.mainnet2&hl=en
+[Edge]: https://edge.app/
+[jaxx]: https://jaxx.io/
 [LightningPeach]: https://lightningpeach.com/
+[Mycelium]: https://mycelium.com/
+[Samourai]: https://samouraiwallet.com/
 [Swiftning]: https://swiftlightning.io/
 [Wallet of Satoshi]: https://walletofsatoshi.com
+[Zap]: https://zap.jackmallers.com/
 
 ## Test data
 
@@ -45,3 +45,4 @@ bitcoin:1DamianM2k8WfNEeJmyqSe2YW1upB7UATx?amount=0.000001&lightning=lnbc1u1pwry
 [![qr]][qr]
 
 [qr]: https://raw.githubusercontent.com/wiki/lncm/ideas/wallet-test-qr.png?1
+
