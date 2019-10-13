@@ -19,6 +19,11 @@ That also means that subsequent releases of `0.0.patch` versions change the cont
 
 #### 2.4. Changes to original source should be applied using `.patch` files
 #### 2.5. Release Candidate (`-rc`) releases should not be published
+#### 2.6. Images MUST NOT introduce opinionated behavior
+#### 2.7. Images MUST embrace default behaviour of the software within
+#### 2.8. Images MAY be extended to introduce opinionated behavior
+
+Using a variant might be a viable approach, but perhaps for smaller changes an in-place `Dockerfile` can be created and built by the users.
 
 
 ### 3. `Dockerfile`
