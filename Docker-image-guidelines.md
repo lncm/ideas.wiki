@@ -57,6 +57,7 @@ NOTE: For external code `commit` should be set to the commit of **our** reposito
 #### 3.9. `EXPOSE` must be used to document all ports software within might use
 #### 3.10. `ENTRYPOINT` should be pointing to a daemon-style binary within
 #### 3.11. `CMD` should only be set for de-facto standard flags, or ones that are required for the image to run
+#### 3.12. Should contain as many comments as necessary for even novices to understand/be able to _Google it_
 
 Examples:
 
