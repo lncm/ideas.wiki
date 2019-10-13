@@ -1,0 +1,115 @@
+This page aspires to consolidate a set of common patterns, and best practices used across all images built & provided by LNCM.  All are explicitly numbered for the ease of reference.
+
+### 1. Own code
+
+This section defines naming, and conventions for completely/mostly in-house projects that are meant to be composable, eg: used in `docker-compose.yml` files within `noma` project.
+
+#### 1.1. Github repos should be named `lncm/<project-name>`
+#### 1.2. Docker Hub repos should inherit the name, `lncm/<project-name>`
+#### 1.2. `Dockerfile`s should be placed in repo root
+
+
+### 2. External code
+
+#### 2.1. Github repos should be named `lncm/docker-<project-name>`
+#### 2.2. Docker Hub repos should drop the `docker-` prefix, and be named `lncm/<project-name>`
+#### 2.3. `Dockerfiles` should be placed in minor-version directories
+
+That also means that subsequent releases of `0.0.patch` versions change the content of the directory, while releases of new `0.minor.0` versions should create a new directory.
+
+#### 2.4. Changes to original source should be applied using `.patch` files
+#### 2.5. Release Candidate (`-rc`) releases should not be published
+
+
+### 3. `Dockerfile`
+
+#### 3.1. Each committed `Dockerfile` MUST be buildable
+
+Meaning: each should have sane defaults, and always allow for a simple `docker build .` right after `git clone`.  Image built by default should target host architecture, and be locally runnable after build.
+
+#### 3.2. Explicit minor version should always be used in `FROM` clauses
+#### 3.3. Should have a `final` stage that only includes minimally necessary ingredients
+#### 3.4. Should specify `LABELS`:
+
+##### 3.4.1. `maintainer=""` for the first/primary maintainer, and `maintainer.<n>=""` for all subsequent ones 
+
+Example:
+	
+```Dockerfile
+LABEL maintainer="Dat Guy <the-king-of@interwebs.com>"
+LABEL maintainer.1="Dat Otha Guy <the-prince-of@interwebs.com>"
+```
+
+##### 3.4.2. `version=""` stating the version of the code within
+##### 3.4.2. `commit=""` defining what commit the image was built from
+
+NOTE: For external code `commit` should be set to the commit of **our** repository, specifically the one that triggered the automated build. 
+
+#### 3.5. Projects targeting Go 1.13 and above, MAY build the same binaries twice using different bases, and only proceed if output binaries are identical
+#### 3.6. Should use `alpine` or `scratch` as base image
+#### 3.7. May use stages and targets
+
+
+### 4. Git Tags
+
+#### 4.1. MUST be GPG-signed
+#### 4.2. Should be opentimestamps-ed
+#### 4.3. Once pushed to remote, git tags MUST NOT be overridden
+#### 4.4. Should be in a format of: `v<project-version>[-<variant-name>][+build<build-no>]`
+
+Valid examples:
+
+```
+v0.0.1
+v0.18.1-nowallet
+v0.17.0.1
+v0.5.0+build666
+v0.19.0-nowallet+build3
+```
+
+#### 4.5. Must not drop version precision from upstream
+#### 4.6. Non-semver versions MAY be used if coming from upstream
+#### 4.7. `+build<N>` should be used to ex. indicate another build of the same upstream version
+
+Examples:
+
+* base Alpine image updated
+* fix of a bug in build-process code
+* optimizations to the final image applied
+* version of `qemu` is changed
+
+#### 4.8. Git tag push should trigger an automated build
+ 
+
+### 5. Docker Tags
+
+#### 5.1. Docker Tags corresponding directly to git tags MUST NOT be overridden
+#### 5.2. Shortened tags should be used
+
+Note: Getting short-tag recommendations on Github Actions can be simplified by using: https://github.com/meeDamian/tag-suggestions
+
+#### 5.3. Docker manifest must be used, for projects targeting multiple architectures
+#### 5.4. `:latest` tag should not be created for stateful projects where it's not safe to skip versions
+
+
+### 6. Variants
+
+#### 6.1. Should be defined as `variant-<variant-name>.patch` files in minor-version directories
+#### 6.2. Should be triggered by git tags containing variant within
+
+Example:
+
+1. `git push origin v0.19.0-nowallet`
+1. If `0.19/variant-nowallet.patch` exists, apply it
+1. Carry on as usual
+
+
+### 7. Automated builds
+
+#### 7.1. All images pushed to Docker Hub MUST be built using an automated system
+#### 7.2. Github Actions should be used
+#### 7.3. Travis and other popular ones MAY be used
+#### 7.4. Deploy should happen on git-tag
+#### 7.5. `README` file must be synced to Docker Hub on either: git-tag push, or pushes to master
+
+NOTE: For Github Actions https://github.com/meeDamian/sync-readme can be used to simplify the process
