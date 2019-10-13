@@ -1,6 +1,6 @@
 This page aspires to consolidate a set of common patterns, and best practices used across all images built & provided by LNCM.  All are explicitly numbered for the ease of reference.
 
-### 1. Own code
+## 1. Own code
 
 This section defines naming, and conventions for completely/mostly in-house projects that are meant to be composable, eg: used in `docker-compose.yml` files within `noma` project.
 
@@ -9,7 +9,7 @@ This section defines naming, and conventions for completely/mostly in-house proj
 #### 1.2. `Dockerfile`s should be placed in repo root
 
 
-### 2. External code
+## 2. External code
 
 #### 2.1. Github repos should be named `lncm/docker-<project-name>`
 #### 2.2. Docker Hub repos should drop the `docker-` prefix, and be named `lncm/<project-name>`
@@ -26,7 +26,7 @@ That also means that subsequent releases of `0.0.patch` versions change the cont
 Using a variant might be a viable approach, but perhaps for smaller changes an in-place `Dockerfile` can be created and built by the users.
 
 
-### 3. `Dockerfile`
+## 3. `Dockerfile`
 
 #### 3.1. Each committed `Dockerfile` MUST be buildable
 
@@ -71,7 +71,7 @@ CMD ["-config", "~/.lncm/invoicer.conf"]
 ```
 
 
-### 4. Git Tags
+## 4. Git Tags
 
 #### 4.1. MUST be GPG-signed
 #### 4.2. Should be opentimestamps-ed
@@ -102,7 +102,7 @@ Examples:
 #### 4.8. Git tag push should trigger an automated build
  
 
-### 5. Docker Tags
+## 5. Docker Tags
 
 #### 5.1. Docker Tags corresponding directly to git tags MUST NOT be overridden
 #### 5.2. Shortened tags should be used
@@ -113,7 +113,7 @@ Note: Getting short-tag recommendations on Github Actions can be simplified by u
 #### 5.4. `:latest` tag should not be created for stateful projects where it's not safe to skip versions
 
 
-### 6. Variants
+## 6. Variants
 
 #### 6.1. Should be defined as `variant-<variant-name>.patch` files in minor-version directories
 #### 6.2. Should be triggered by git tags containing variant within
@@ -125,7 +125,7 @@ Example:
 1. Carry on as usual
 
 
-### 7. Automated builds
+## 7. Automated builds
 
 #### 7.1. All images pushed to Docker Hub MUST be built using an automated system
 #### 7.2. Github Actions should be used
