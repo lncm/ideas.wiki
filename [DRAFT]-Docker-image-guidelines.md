@@ -53,6 +53,21 @@ NOTE: For external code `commit` should be set to the commit of **our** reposito
 #### 3.5. Projects targeting Go 1.13 and above, MAY build the same binaries twice using different bases, and only proceed if output binaries are identical
 #### 3.6. Should use `alpine` or `scratch` as base image
 #### 3.7. May use stages and targets
+#### 3.8. `VOLUME` must be used to expose all default app-data directories
+#### 3.9. `EXPOSE` must be used to document all ports software within might use
+#### 3.10. `ENTRYPOINT` should be pointing to a daemon-style binary within
+#### 3.11. `CMD` should only be set for de-facto standard flags, or ones that are required for the image to run
+
+Examples:
+
+```
+# de-facto standard interfaces for ZMQ on Bitcoind
+CMD ["-zmqpubrawblock=tcp://0.0.0.0:28332", "-zmqpubrawtx=tcp://0.0.0.0:28333"]
+
+# required config path (if invoicer wouldn't specify default config within):
+ENTRYPOINT ["/bin/invoicer"]
+CMD ["-config", "~/.lncm/invoicer.conf"]
+```
 
 
 ### 4. Git Tags
