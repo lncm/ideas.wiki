@@ -177,6 +177,8 @@ Example:
 1. If `0.19/variant-nowallet.patch` exists, apply it
 1. Carry on as usual
 
+#### 6.3. Builds triggered by pushes to `master` MAY only check if variants apply w/o building them
+
 
 ## 7. Automated builds
 
