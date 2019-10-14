@@ -1,17 +1,20 @@
-This page aspires to consolidate a set of common patterns, and best practices used across all images built & provided by LNCM.  All are explicitly numbered for the ease of reference.
+This consolidate common patterns and best practices used across all images built & provided by @lncm.  All rules are numbered for the ease of reference.
 
-# **NOTE:** ⚠️ This is a DRAFT.  Any and all numbers, content and ordering can and will change.
+# **NOTE:** ⚠️ This is a DRAFT.  Any numbers, content and ordering can and will change.
 
-## 1. Own code
+# 1. Own code
 
-This section defines naming, and conventions for completely/mostly in-house projects that are meant to be composable, eg: used in `docker-compose.yml` files within `noma` project.
+This applies to project written mostly, or completely in-house (ex. `invoicer`).  Especially ones that are meant to be used as composables in eg. `docker-compose.yml` files within `noma`.
 
 ### 1.1. Github repos should be named `lncm/<project-name>`
 ### 1.2. Docker Hub repos should inherit the name, `lncm/<project-name>`
 ### 1.2. `Dockerfile`s should be placed in repo root
 
+---
 
-## 2. External code
+# 2. External code
+
+This applies to all code that's written externally, that we only provide a wrapper for (ex. `bitcoind`, `lnd`).
 
 ### 2.1. Github repos should be named `lncm/docker-<project-name>`
 ### 2.2. Docker Hub repos should drop the `docker-` prefix, and be named `lncm/<project-name>`
@@ -27,8 +30,11 @@ That also means that subsequent releases of `0.0.patch` versions change the cont
 
 Using a variant might be a viable approach, but perhaps for smaller changes an in-place `Dockerfile` can be created and built by the users.
 
+---
 
 ## 3. `Dockerfile`
+
+This defines a set of rules to keep in mind while writing, and within a `Dockerfile`.
 
 ### 3.1. Each committed `Dockerfile` MUST be buildable
 
@@ -59,7 +65,6 @@ NOTE: For external code `commit` should be set to the commit of **our** reposito
 ### 3.9. `EXPOSE` must be used to document all ports software within might use
 ### 3.10. `ENTRYPOINT` should be pointing to a daemon-style binary within
 ### 3.11. `CMD` should only be set for de-facto standard flags, or ones that are required for the image to run
-### 3.12. Should contain as many comments as necessary for even novices to understand/be able to _Google it_
 
 Examples:
 
@@ -72,8 +77,13 @@ ENTRYPOINT ["/bin/invoicer"]
 CMD ["-config", "~/.lncm/invoicer.conf"]
 ```
 
+### 3.12. Should contain as many comments as necessary for even novices to understand/be able to _Google it_
+
+---
 
 ## 4. Git Tags
+
+This defines how the source code of the projects should be tagged for release.
 
 ### 4.1. MUST be GPG-signed
 ### 4.2. Should be opentimestamps-ed
@@ -101,10 +111,13 @@ Examples:
 * optimizations to the final image applied
 * version of `qemu` is changed
 
-### 4.8. Git tag push should trigger an automated build
- 
+### 4.8. Git tag push SHOULD trigger an automated build, while pushes of commits to a branch SHOULD NOT
+
+--- 
 
 ## 5. Docker Tags
+
+This defines how already built images should be tagged for distribution.
 
 ### 5.1. Docker Tags corresponding directly to git tags MUST NOT be overridden
 ### 5.2. Shortened tags should be used
@@ -114,23 +127,34 @@ Note: Getting short-tag recommendations on Github Actions can be simplified by u
 ### 5.3. Docker manifest must be used, for projects targeting multiple architectures
 ### 5.4. `:latest` tag should not be created for stateful projects where it's not safe to skip versions
 
+---
 
 ## 6. Variants
 
+This defines how alternative flavors/variants should be handled.
+
 ### 6.1. Should be defined as `variant-<variant-name>.patch` files in minor-version directories
 
-Example: To create a `-monitoring` variant for `0.8/` version of `lnd`:
+Example (create): To create a `monitoring` variant for `0.8/` version of `lnd`:
 
 1. Make sure all prior changes are committed/stashed/deleted within `0.8/`
-1. Apply variant changes to files
-1. Run: `git diff --no-prefix --relative=0.8/ > 0.8/variant-monitoring.patch`
-1. Add & commit `0.8/variant-monitoring.patch`
-1. _Un-apply_ all variant changes with: `git checkout -- .` or `git restore .`
+1. Apply variant-specific changes to files
+1. Create `.patch` file using sth like:
+	```
+	git diff --no-prefix --relative=0.8/ > 0.8/variant-monitoring.patch
+	```
 
-Later, to apply that patch, `patch < variant-monitoring.patch` can be used.
+1. Add & commit `0.8/variant-monitoring.patch`
+1. _Un-apply_ all variant changes with ex: `git checkout -- .`, or `git restore .`
+
+Example (apply): Later, to build said variant the patch can be applied with:
+
+```
+patch < variant-monitoring.patch` can be used.
+```
 
 <details>
-	<summary><code>variant-monitoring.patch</code></summary>
+	<summary>Click to see <code>variant-monitoring.patch</code></summary>
 
 ```patch
 diff --git Dockerfile Dockerfile
@@ -169,7 +193,7 @@ index 3da6714..0f73bc8 100755
 
 </details>
 
-### 6.2. Should be triggered by git tags containing variant within
+### 6.2. Should be triggered by git tag containing variant within
 
 More on howto: https://stackoverflow.com/questions/3418277/how-to-apply-git-diff-patch-without-git-installed
 
@@ -181,13 +205,18 @@ Example:
 
 ### 6.3. Builds triggered by pushes to `master` MAY only check if variants apply w/o building them
 
+---
 
 ## 7. Automated builds
+
+This defines how the Automated-builds system should behave.
 
 ### 7.1. All images pushed to Docker Hub MUST be built using an automated system
 ### 7.2. Github Actions should be used
 ### 7.3. Travis and other popular ones MAY be used
 ### 7.4. Deploy should happen on git-tag
 ### 7.5. `README` file must be synced to Docker Hub on either: git-tag push, or pushes to master
+### 7.6. Checksums of produced artifacts should be printed
+### 7.7. Checksums & authenticity of downloaded software MUST be verified
 
 NOTE: For Github Actions https://github.com/meeDamian/sync-readme can be used to simplify the process
