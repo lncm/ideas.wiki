@@ -79,6 +79,18 @@ CMD ["-config", "~/.lncm/invoicer.conf"]
 
 ### 3.12. Should contain as many comments as necessary for even novices to understand/be able to _Google it_
 
+### 3.13. `COPY` SHOULD be followed by integrity check verification
+
+Example:
+
+```Dockerfile
+ENV BUILDFILE_HASH=a981094129632db17661613fe9d20e0e6b15aa498c65355e2088699b24c97f10
+COPY ./build.sh .
+
+# Verify that the build file is what's expected
+RUN echo "${BUILDFILE_HASH}  build.sh" | sha256sum -c
+```
+
 ---
 
 ## 4. Git Tags
